@@ -1,0 +1,20 @@
+; Single molecule, effectively in vacuum: 8 nm box, 3.0 nm plain cut-off.
+; Every intramolecular pair is inside the cut-off and no periodic image is.
+; Conjugate gradients with a steepest-descent step every 1000 steps.
+integrator              = cg
+nstcgsteep              = 1000
+emtol                   = 10.0
+nsteps                  = 50000
+cutoff-scheme           = Verlet
+pbc                     = xyz
+verlet-buffer-tolerance = -1
+rlist                   = 3.3
+coulombtype             = Cut-off
+coulomb-modifier        = None
+rcoulomb                = 3.0
+epsilon-rf              = 1
+vdwtype                 = Cut-off
+vdw-modifier            = None
+rvdw                    = 3.0
+DispCorr                = no
+constraints             = none
