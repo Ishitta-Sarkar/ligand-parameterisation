@@ -1,0 +1,15 @@
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# scratch space used by the scripts (LIGPARAM_WORK defaults to ./work)
+work/
+
+
+
+
+
+
+
