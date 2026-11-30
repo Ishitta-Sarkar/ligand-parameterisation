@@ -1,0 +1,76 @@
+{
+  "n_molecules": 8,
+  "n_gromacs_topologies_tested_vacuum": 17,
+  "n_water_box_runs": 16,
+  "charges": {
+    "a_vs_b_max_abs_diff_e": 0.013,
+    "a_vs_b_max_rmsd_e": 0.0032,
+    "a_vs_mmff94_rmsd_range_e": [
+      0.0652,
+      0.1531
+    ],
+    "a_vs_gasteiger_rmsd_range_e": [
+      0.0956,
+      0.2997
+    ],
+    "swissparam_vs_mmff94_max_abs_diff_e": 0.0,
+    "swissparam_vs_a_rmsd_e": 0.0905,
+    "conformer_max_range_e": 0.077,
+    "conformer_max_range_molecule": "indomethacin_anion",
+    "conformer_mean_sd_range_e": [
+      0.0,
+      0.0073
+    ]
+  },
+  "bonded_sage_vs_gaff2": {
+    "max_abs_diff_b0_A": 0.041,
+    "max_abs_diff_theta0_deg": 16.1569,
+    "mean_abs_diff_theta0_range_deg": [
+      0.7834,
+      2.1395
+    ]
+  },
+  "vacuum_minimisation": {
+    "all_reached_emtol": true,
+    "max_final_force": 9.95,
+    "heavy_rmsd_to_xtb_range_A": [
+      0.043,
+      0.508
+    ],
+    "bond_rmsd_to_xtb_range_A": [
+      0.0164,
+      0.0539
+    ]
+  },
+  "vacuum_md": {
+    "max_bond_deviation_A": 0.271,
+    "temperature_range_K": [
+      298.2,
+      306.0
+    ]
+  },
+  "water": {
+    "total_lincs_warnings": 0,
+    "max_bond_deviation_A": 0.253,
+    "temperature_range_K": [
+      299.4,
+      300.5
+    ],
+    "density_range_kg_m3": [
+      983.4,
+      991.7
+    ],
+    "max_ligand_rmsd_A": 2.18
+  },
+  "swissparam_ester_angle": {
+    "atoms_1based": [
+      2,
+      4,
+      5
+    ],
+    "theta0_swissparam_deg": 95.3,
+    "theta0_gaff2_deg": 121.29,
+    "minimised_swissparam_deg": 108.5,
+    "xtb_deg": 119.3
+  }
+}

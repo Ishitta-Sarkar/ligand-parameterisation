@@ -1,0 +1,53 @@
+{
+  "note": "wall-clock seconds, one run per molecule, 8-core CPU workstation",
+  "ligands": {
+    "celecoxib": {
+      "antechamber_am1bcc_s": 41.87,
+      "parmchk2_s": 0.04,
+      "acpype_s": 0.74,
+      "total_s": 42.65
+    },
+    "ibuprofen_neutral": {
+      "antechamber_am1bcc_s": 7.63,
+      "parmchk2_s": 0.02,
+      "acpype_s": 0.35,
+      "total_s": 8.0
+    },
+    "ibuprofen_anion": {
+      "antechamber_am1bcc_s": 10.09,
+      "parmchk2_s": 0.02,
+      "acpype_s": 0.35,
+      "total_s": 10.46
+    },
+    "indomethacin_neutral": {
+      "antechamber_am1bcc_s": 36.44,
+      "parmchk2_s": 0.03,
+      "acpype_s": 0.36,
+      "total_s": 36.83
+    },
+    "indomethacin_anion": {
+      "antechamber_am1bcc_s": 42.58,
+      "parmchk2_s": 0.03,
+      "acpype_s": 0.36,
+      "total_s": 42.97
+    },
+    "aspirin_neutral": {
+      "antechamber_am1bcc_s": 3.24,
+      "parmchk2_s": 0.02,
+      "acpype_s": 0.29,
+      "total_s": 3.55
+    },
+    "aspirin_anion": {
+      "antechamber_am1bcc_s": 2.47,
+      "parmchk2_s": 0.01,
+      "acpype_s": 0.3,
+      "total_s": 2.79
+    },
+    "caffeine": {
+      "antechamber_am1bcc_s": 0.71,
+      "parmchk2_s": 0.02,
+      "acpype_s": 0.32,
+      "total_s": 1.05
+    }
+  }
+}

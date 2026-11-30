@@ -1,0 +1,77 @@
+{
+  "embedding_seed": 20261129,
+  "ligands": {
+    "celecoxib": {
+      "pubchem_cid": 2662,
+      "formula": "C17H14F3N3O2S",
+      "formal_charge": 0,
+      "n_atoms": 40,
+      "n_heavy_atoms": 26,
+      "n_rotatable_bonds": 4,
+      "mmff94_energy_kcal_mol": 60.067
+    },
+    "ibuprofen_neutral": {
+      "pubchem_cid": 3672,
+      "formula": "C13H18O2",
+      "formal_charge": 0,
+      "n_atoms": 33,
+      "n_heavy_atoms": 15,
+      "n_rotatable_bonds": 4,
+      "mmff94_energy_kcal_mol": 25.286
+    },
+    "ibuprofen_anion": {
+      "pubchem_cid": 3672,
+      "formula": "C13H17O2-",
+      "formal_charge": -1,
+      "n_atoms": 32,
+      "n_heavy_atoms": 15,
+      "n_rotatable_bonds": 4,
+      "mmff94_energy_kcal_mol": 59.777
+    },
+    "indomethacin_neutral": {
+      "pubchem_cid": 3715,
+      "formula": "C19H16ClNO4",
+      "formal_charge": 0,
+      "n_atoms": 41,
+      "n_heavy_atoms": 25,
+      "n_rotatable_bonds": 4,
+      "mmff94_energy_kcal_mol": 95.573
+    },
+    "indomethacin_anion": {
+      "pubchem_cid": 3715,
+      "formula": "C19H15ClNO4-",
+      "formal_charge": -1,
+      "n_atoms": 40,
+      "n_heavy_atoms": 25,
+      "n_rotatable_bonds": 4,
+      "mmff94_energy_kcal_mol": 124.516
+    },
+    "aspirin_neutral": {
+      "pubchem_cid": 2244,
+      "formula": "C9H8O4",
+      "formal_charge": 0,
+      "n_atoms": 21,
+      "n_heavy_atoms": 13,
+      "n_rotatable_bonds": 2,
+      "mmff94_energy_kcal_mol": 18.91
+    },
+    "aspirin_anion": {
+      "pubchem_cid": 2244,
+      "formula": "C9H7O4-",
+      "formal_charge": -1,
+      "n_atoms": 20,
+      "n_heavy_atoms": 13,
+      "n_rotatable_bonds": 2,
+      "mmff94_energy_kcal_mol": 40.292
+    },
+    "caffeine": {
+      "pubchem_cid": 2519,
+      "formula": "C8H10N4O2",
+      "formal_charge": 0,
+      "n_atoms": 24,
+      "n_heavy_atoms": 14,
+      "n_rotatable_bonds": 0,
+      "mmff94_energy_kcal_mol": -122.528
+    }
+  }
+}

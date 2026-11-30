@@ -1,0 +1,354 @@
+{
+  "note": "differences are other minus reference; reference is route A (GAFF2). Bond lengths in angstrom, angles in degrees. Force-constant ratio uses the GROMACS harmonic constants of both topologies.",
+  "ligands": {
+    "celecoxib": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 42,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0051,
+          "max_abs_diff_eq_A": 0.0399,
+          "median_force_constant_ratio_other_over_ref": 1.064,
+          "largest_difference_term": {
+            "atoms_1based": [
+              9,
+              10
+            ],
+            "ref_eq_A": 1.428,
+            "other_eq_A": 1.468,
+            "smallest_ring_containing_term": 5
+          }
+        },
+        "angles": {
+          "n_shared": 70,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 1.4222,
+          "max_abs_diff_eq_deg": 12.5669,
+          "median_force_constant_ratio_other_over_ref": 0.985,
+          "largest_difference_term": {
+            "atoms_1based": [
+              9,
+              10,
+              11
+            ],
+            "ref_eq_deg": 120.7,
+            "other_eq_deg": 108.133,
+            "smallest_ring_containing_term": 5
+          }
+        }
+      }
+    },
+    "ibuprofen_neutral": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 33,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0022,
+          "max_abs_diff_eq_A": 0.0058,
+          "median_force_constant_ratio_other_over_ref": 1.037,
+          "largest_difference_term": {
+            "atoms_1based": [
+              13,
+              14
+            ],
+            "ref_eq_A": 1.219,
+            "other_eq_A": 1.225,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 58,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 0.8702,
+          "max_abs_diff_eq_deg": 7.3464,
+          "median_force_constant_ratio_other_over_ref": 1.327,
+          "largest_difference_term": {
+            "atoms_1based": [
+              11,
+              13,
+              15
+            ],
+            "ref_eq_deg": 112.74,
+            "other_eq_deg": 120.086,
+            "smallest_ring_containing_term": null
+          }
+        }
+      }
+    },
+    "ibuprofen_anion": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 32,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0045,
+          "max_abs_diff_eq_A": 0.041,
+          "median_force_constant_ratio_other_over_ref": 1.037,
+          "largest_difference_term": {
+            "atoms_1based": [
+              13,
+              14
+            ],
+            "ref_eq_A": 1.219,
+            "other_eq_A": 1.26,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 57,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 0.7834,
+          "max_abs_diff_eq_deg": 6.5503,
+          "median_force_constant_ratio_other_over_ref": 1.327,
+          "largest_difference_term": {
+            "atoms_1based": [
+              14,
+              13,
+              15
+            ],
+            "ref_eq_deg": 130.16,
+            "other_eq_deg": 123.61,
+            "smallest_ring_containing_term": null
+          }
+        }
+      }
+    },
+    "indomethacin_neutral": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 43,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0044,
+          "max_abs_diff_eq_A": 0.0332,
+          "median_force_constant_ratio_other_over_ref": 1.064,
+          "largest_difference_term": {
+            "atoms_1based": [
+              15,
+              16
+            ],
+            "ref_eq_A": 1.423,
+            "other_eq_A": 1.39,
+            "smallest_ring_containing_term": 5
+          }
+        },
+        "angles": {
+          "n_shared": 71,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 2.0859,
+          "max_abs_diff_eq_deg": 16.1569,
+          "median_force_constant_ratio_other_over_ref": 1.148,
+          "largest_difference_term": {
+            "atoms_1based": [
+              2,
+              3,
+              8
+            ],
+            "ref_eq_deg": 124.29,
+            "other_eq_deg": 108.133,
+            "smallest_ring_containing_term": 5
+          }
+        }
+      }
+    },
+    "indomethacin_anion": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 42,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0061,
+          "max_abs_diff_eq_A": 0.041,
+          "median_force_constant_ratio_other_over_ref": 1.064,
+          "largest_difference_term": {
+            "atoms_1based": [
+              5,
+              6
+            ],
+            "ref_eq_A": 1.219,
+            "other_eq_A": 1.26,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 70,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 2.0326,
+          "max_abs_diff_eq_deg": 16.1569,
+          "median_force_constant_ratio_other_over_ref": 1.126,
+          "largest_difference_term": {
+            "atoms_1based": [
+              2,
+              3,
+              8
+            ],
+            "ref_eq_deg": 124.29,
+            "other_eq_deg": 108.133,
+            "smallest_ring_containing_term": 5
+          }
+        }
+      }
+    },
+    "aspirin_neutral": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 21,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0035,
+          "max_abs_diff_eq_A": 0.0229,
+          "median_force_constant_ratio_other_over_ref": 1.064,
+          "largest_difference_term": {
+            "atoms_1based": [
+              10,
+              11
+            ],
+            "ref_eq_A": 1.491,
+            "other_eq_A": 1.468,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 32,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 1.4335,
+          "max_abs_diff_eq_deg": 9.2864,
+          "median_force_constant_ratio_other_over_ref": 1.08,
+          "largest_difference_term": {
+            "atoms_1based": [
+              1,
+              2,
+              4
+            ],
+            "ref_eq_deg": 110.8,
+            "other_eq_deg": 120.086,
+            "smallest_ring_containing_term": null
+          }
+        }
+      },
+      "swissparam_vs_gaff2": {
+        "bonds": {
+          "n_shared": 21,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0125,
+          "max_abs_diff_eq_A": 0.035,
+          "median_force_constant_ratio_other_over_ref": 1.132,
+          "largest_difference_term": {
+            "atoms_1based": [
+              1,
+              2
+            ],
+            "ref_eq_A": 1.527,
+            "other_eq_A": 1.492,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 32,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 2.4529,
+          "max_abs_diff_eq_deg": 25.99,
+          "median_force_constant_ratio_other_over_ref": 0.902,
+          "largest_difference_term": {
+            "atoms_1based": [
+              2,
+              4,
+              5
+            ],
+            "ref_eq_deg": 121.29,
+            "other_eq_deg": 95.3,
+            "smallest_ring_containing_term": null
+          }
+        }
+      }
+    },
+    "aspirin_anion": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 20,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0071,
+          "max_abs_diff_eq_A": 0.041,
+          "median_force_constant_ratio_other_over_ref": 1.064,
+          "largest_difference_term": {
+            "atoms_1based": [
+              11,
+              12
+            ],
+            "ref_eq_A": 1.219,
+            "other_eq_A": 1.26,
+            "smallest_ring_containing_term": null
+          }
+        },
+        "angles": {
+          "n_shared": 31,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 1.3053,
+          "max_abs_diff_eq_deg": 9.2864,
+          "median_force_constant_ratio_other_over_ref": 1.083,
+          "largest_difference_term": {
+            "atoms_1based": [
+              1,
+              2,
+              4
+            ],
+            "ref_eq_deg": 110.8,
+            "other_eq_deg": 120.086,
+            "smallest_ring_containing_term": null
+          }
+        }
+      }
+    },
+    "caffeine": {
+      "sage_vs_gaff2": {
+        "bonds": {
+          "n_shared": 25,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_A": 0.0059,
+          "max_abs_diff_eq_A": 0.0154,
+          "median_force_constant_ratio_other_over_ref": 1.04,
+          "largest_difference_term": {
+            "atoms_1based": [
+              4,
+              5
+            ],
+            "ref_eq_A": 1.371,
+            "other_eq_A": 1.387,
+            "smallest_ring_containing_term": 5
+          }
+        },
+        "angles": {
+          "n_shared": 43,
+          "n_only_ref": 0,
+          "n_only_other": 0,
+          "mean_abs_diff_eq_deg": 2.1395,
+          "max_abs_diff_eq_deg": 9.9877,
+          "median_force_constant_ratio_other_over_ref": 1.045,
+          "largest_difference_term": {
+            "atoms_1based": [
+              3,
+              2,
+              6
+            ],
+            "ref_eq_deg": 110.48,
+            "other_eq_deg": 120.468,
+            "smallest_ring_containing_term": 5
+          }
+        }
+      }
+    }
+  }
+}

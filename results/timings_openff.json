@@ -1,0 +1,54 @@
+{
+  "note": "wall-clock seconds, one run per molecule, 8-core CPU workstation",
+  "force_field": "openff_unconstrained-2.2.1.offxml",
+  "ligands": {
+    "celecoxib": {
+      "am1bcc_s": 26.22,
+      "parameter_assignment_s": 0.06,
+      "gromacs_export_s": 0.02,
+      "total_s": 26.31
+    },
+    "ibuprofen_neutral": {
+      "am1bcc_s": 19.5,
+      "parameter_assignment_s": 0.02,
+      "gromacs_export_s": 0.01,
+      "total_s": 19.53
+    },
+    "ibuprofen_anion": {
+      "am1bcc_s": 11.38,
+      "parameter_assignment_s": 0.02,
+      "gromacs_export_s": 0.01,
+      "total_s": 11.41
+    },
+    "indomethacin_neutral": {
+      "am1bcc_s": 45.59,
+      "parameter_assignment_s": 0.02,
+      "gromacs_export_s": 0.01,
+      "total_s": 45.62
+    },
+    "indomethacin_anion": {
+      "am1bcc_s": 53.77,
+      "parameter_assignment_s": 0.02,
+      "gromacs_export_s": 0.01,
+      "total_s": 53.8
+    },
+    "aspirin_neutral": {
+      "am1bcc_s": 4.49,
+      "parameter_assignment_s": 0.01,
+      "gromacs_export_s": 0.01,
+      "total_s": 4.52
+    },
+    "aspirin_anion": {
+      "am1bcc_s": 2.12,
+      "parameter_assignment_s": 0.01,
+      "gromacs_export_s": 0.01,
+      "total_s": 2.15
+    },
+    "caffeine": {
+      "am1bcc_s": 5.35,
+      "parameter_assignment_s": 0.02,
+      "gromacs_export_s": 0.01,
+      "total_s": 5.38
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "celecoxib": {
+    "gaff2": {
+      "bonds": 42,
+      "constraints": 0,
+      "pairs": 85,
+      "angles": 70,
+      "proper_dihedral_terms": 96,
+      "improper_terms": 16,
+      "atoms": 40
+    },
+    "openff": {
+      "bonds": 42,
+      "constraints": 0,
+      "pairs": 85,
+      "angles": 70,
+      "proper_dihedral_terms": 102,
+      "improper_terms": 51,
+      "atoms": 40
+    }
+  },
+  "ibuprofen_neutral": {
+    "gaff2": {
+      "bonds": 33,
+      "constraints": 0,
+      "pairs": 77,
+      "angles": 58,
+      "proper_dihedral_terms": 88,
+      "improper_terms": 7,
+      "atoms": 33
+    },
+    "openff": {
+      "bonds": 33,
+      "constraints": 0,
+      "pairs": 77,
+      "angles": 58,
+      "proper_dihedral_terms": 83,
+      "improper_terms": 21,
+      "atoms": 33
+    }
+  },
+  "ibuprofen_anion": {
+    "gaff2": {
+      "bonds": 32,
+      "constraints": 0,
+      "pairs": 75,
+      "angles": 57,
+      "proper_dihedral_terms": 88,
+      "improper_terms": 7,
+      "atoms": 32
+    },
+    "openff": {
+      "bonds": 32,
+      "constraints": 0,
+      "pairs": 75,
+      "angles": 57,
+      "proper_dihedral_terms": 82,
+      "improper_terms": 21,
+      "atoms": 32
+    }
+  },
+  "indomethacin_neutral": {
+    "gaff2": {
+      "bonds": 43,
+      "constraints": 0,
+      "pairs": 86,
+      "angles": 71,
+      "proper_dihedral_terms": 106,
+      "improper_terms": 17,
+      "atoms": 41
+    },
+    "openff": {
+      "bonds": 43,
+      "constraints": 0,
+      "pairs": 86,
+      "angles": 71,
+      "proper_dihedral_terms": 113,
+      "improper_terms": 51,
+      "atoms": 41
+    }
+  },
+  "indomethacin_anion": {
+    "gaff2": {
+      "bonds": 42,
+      "constraints": 0,
+      "pairs": 84,
+      "angles": 70,
+      "proper_dihedral_terms": 105,
+      "improper_terms": 17,
+      "atoms": 40
+    },
+    "openff": {
+      "bonds": 42,
+      "constraints": 0,
+      "pairs": 84,
+      "angles": 70,
+      "proper_dihedral_terms": 114,
+      "improper_terms": 51,
+      "atoms": 40
+    }
+  },
+  "aspirin_neutral": {
+    "gaff2": {
+      "bonds": 21,
+      "constraints": 0,
+      "pairs": 37,
+      "angles": 32,
+      "proper_dihedral_terms": 46,
+      "improper_terms": 8,
+      "atoms": 21
+    },
+    "openff": {
+      "bonds": 21,
+      "constraints": 0,
+      "pairs": 37,
+      "angles": 32,
+      "proper_dihedral_terms": 47,
+      "improper_terms": 24,
+      "atoms": 21
+    },
+    "swissparam": {
+      "bonds": 21,
+      "constraints": 0,
+      "pairs": 37,
+      "angles": 32,
+      "proper_dihedral_terms": 56,
+      "improper_terms": 10,
+      "atoms": 21
+    }
+  },
+  "aspirin_anion": {
+    "gaff2": {
+      "bonds": 20,
+      "constraints": 0,
+      "pairs": 35,
+      "angles": 31,
+      "proper_dihedral_terms": 43,
+      "improper_terms": 8,
+      "atoms": 20
+    },
+    "openff": {
+      "bonds": 20,
+      "constraints": 0,
+      "pairs": 35,
+      "angles": 31,
+      "proper_dihedral_terms": 44,
+      "improper_terms": 24,
+      "atoms": 20
+    }
+  },
+  "caffeine": {
+    "gaff2": {
+      "bonds": 25,
+      "constraints": 0,
+      "pairs": 46,
+      "angles": 43,
+      "proper_dihedral_terms": 54,
+      "improper_terms": 8,
+      "atoms": 24
+    },
+    "openff": {
+      "bonds": 25,
+      "constraints": 0,
+      "pairs": 46,
+      "angles": 43,
+      "proper_dihedral_terms": 85,
+      "improper_terms": 24,
+      "atoms": 24
+    }
+  }
+}

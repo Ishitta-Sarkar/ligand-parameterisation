@@ -1,0 +1,37 @@
+{
+  "method": "GFN2-xTB, gas phase, --opt tight",
+  "ligands": {
+    "celecoxib": {
+      "total_energy_Eh": -77.883019781464,
+      "wall_s": 0.87
+    },
+    "ibuprofen_neutral": {
+      "total_energy_Eh": -45.170030584245,
+      "wall_s": 0.22
+    },
+    "ibuprofen_anion": {
+      "total_energy_Eh": -44.889784920264,
+      "wall_s": 0.39
+    },
+    "indomethacin_neutral": {
+      "total_energy_Eh": -72.6297889783,
+      "wall_s": 1.03
+    },
+    "indomethacin_anion": {
+      "total_energy_Eh": -72.363264768422,
+      "wall_s": 0.38
+    },
+    "aspirin_neutral": {
+      "total_energy_Eh": -39.631858652998,
+      "wall_s": 0.22
+    },
+    "aspirin_anion": {
+      "total_energy_Eh": -39.368219410197,
+      "wall_s": 0.33
+    },
+    "caffeine": {
+      "total_energy_Eh": -42.153937218409,
+      "wall_s": 0.09
+    }
+  }
+}
