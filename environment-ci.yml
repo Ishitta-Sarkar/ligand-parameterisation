@@ -1,0 +1,13 @@
+# Reduced environment for continuous integration. It runs the tests, including
+# the grompp checks of the committed topologies, but not the AM1-BCC, xTB or
+# MD steps.
+name: ligand-params-ci
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - gromacs=2026.3
+  - rdkit=2026.09.2
+  - numpy=2.5.5
+  - matplotlib-base=3.11.2
+  - pytest=9.2.0

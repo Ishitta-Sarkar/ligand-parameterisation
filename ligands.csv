@@ -1,0 +1,9 @@
+id,name,pubchem_cid,smiles,formal_charge,reason
+celecoxib,celecoxib,2662,Cc1ccc(cc1)-c1cc(nn1-c1ccc(cc1)S(N)(=O)=O)C(F)(F)F,0,"COX-2 inhibitor used in the linked docking and MD repositories; sulfonamide, CF3 group, N-aryl pyrazole"
+ibuprofen_neutral,ibuprofen (S),3672,CC(C)Cc1ccc(cc1)[C@H](C)C(=O)O,0,"flexible alkyl chain, one stereocentre, carboxylic acid"
+ibuprofen_anion,ibuprofen (S) carboxylate,3672,CC(C)Cc1ccc(cc1)[C@H](C)C(=O)[O-],-1,"form expected at pH 7.4; checks handling of a net charge of -1"
+indomethacin_neutral,indomethacin,3715,Cc1c(CC(=O)O)c2cc(OC)ccc2n1C(=O)c1ccc(Cl)cc1,0,"N-acyl indole, aryl chloride, methoxy ether, carboxylic acid"
+indomethacin_anion,indomethacin carboxylate,3715,Cc1c(CC(=O)[O-])c2cc(OC)ccc2n1C(=O)c1ccc(Cl)cc1,-1,"form expected at pH 7.4"
+aspirin_neutral,aspirin,2244,CC(=O)Oc1ccccc1C(=O)O,0,"small; aryl ester next to a carboxylic acid; the one molecule with a SwissParam output on file"
+aspirin_anion,aspirin carboxylate,2244,CC(=O)Oc1ccccc1C(=O)[O-],-1,"form expected at pH 7.4"
+caffeine,caffeine,2519,Cn1cnc2c1c(=O)n(C)c(=O)n2C,0,"non-NSAID control: fused purine, heteroaromatic and amide-type nitrogens, no ionisable group near pH 7.4"

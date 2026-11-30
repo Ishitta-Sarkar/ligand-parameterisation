@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Small-molecule ligand parameters for molecular dynamics: three licence-free routes compared"
+type: software
+authors:
+  - family-names: Sarkar
+    given-names: Ishitta
+    orcid: "https://orcid.org/0009-0008-1028-6010"
+    website: "https://ishitta-sarkar.github.io"
+repository-code: "https://github.com/Ishitta-Sarkar/ligand-parameterisation"
+license: MIT
+date-released: 2026-11-29
+abstract: >-
+  Scripted comparison of GAFF2/AM1-BCC (AmberTools, acpype) and OpenFF Sage
+  2.2.1/AM1-BCC parameters for eight small molecules (celecoxib, ibuprofen,
+  indomethacin, aspirin, caffeine; the acids as neutral and anionic forms),
+  with one archived SwissParam result for aspirin and documented SwissParam
+  and CGenFF procedures. Charges, atom typing and bonded terms are compared;
+  every topology is minimised and simulated in GROMACS in vacuum and, for the
+  two offline routes, in TIP3P water, and geometries are compared with
+  GFN2-xTB.
+keywords:
+  - force field parameterisation
+  - GAFF2
+  - AM1-BCC
+  - OpenFF Sage
+  - SwissParam
+  - CGenFF
+  - GROMACS
+  - molecular dynamics
