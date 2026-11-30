@@ -1,0 +1,38 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: environment-ci.yml
+          cache-environment: true
+      - name: Run tests (includes grompp checks of the committed topologies)
+        run: python -m pytest -q tests
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
