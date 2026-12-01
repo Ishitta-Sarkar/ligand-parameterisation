@@ -48,7 +48,7 @@ GAFF2/AM1-BCC parameters were used for the COX-2/celecoxib simulation.
 | GROMACS checks: TIP3P water box, minimisation, 100 ps NVT, 500 ps NPT | Executed for routes A and B (16 runs). Not run for the SwissParam topology (see below) |
 | Parameter comparison, analysis, AM1-BCC conformer test, figures (`scripts/06`–`10`) | Executed |
 | Tests (`tests/`), including `grompp` on every committed topology | Executed, all passing |
-| Continuous integration on GitHub (`.github/workflows/tests.yml`) | Defined; not run before publication |
+| Continuous integration on GitHub (`.github/workflows/tests.yml`) | Defined; first run on GitHub passed (38 s) |
 
 Everything was run on one Linux machine with 8 CPU cores and no GPU. Software
 versions are pinned in `environment.yml` (AmberTools 26.0, acpype 2026.10.15,
